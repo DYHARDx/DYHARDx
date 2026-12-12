@@ -11,6 +11,11 @@ Android, Full-Stack and Python Developer · 350+ merged open source pull request
 [![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=flat-square&logo=twitter&logoColor=white)](https://twitter.com/dyhardx)
 [![NSOC](https://img.shields.io/badge/nsoc.in-111?style=flat-square&logo=googlechrome&logoColor=white)](https://nsoc.in)
 
+![Merged PRs](https://img.shields.io/badge/Merged%20PRs-350%2B-2ea44f?style=flat-square&logo=git&logoColor=white)
+![Public Repos](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FDYHARDx&query=%24.public_repos&label=Public%20Repos&color=0969da&style=flat-square&logo=github)
+![Followers](https://img.shields.io/github/followers/DYHARDx?label=Followers&style=flat-square&color=6e7781&logo=github)
+![Weekly Users](https://img.shields.io/badge/LPU%20Nexus-20k%20students%20weekly-8250df?style=flat-square)
+
 </div>
 
 ---
@@ -51,9 +56,20 @@ I have **350+ merged pull requests** across open source projects, and I build An
 
 <div align="center">
 
-<img src="./aman-stats.svg?v=1" alt="GitHub Stats" height="170"/>
-&nbsp;
-<img src="./aman-langs.svg?v=1" alt="Top Languages" height="170"/>
+<img src="https://github-readme-stats.vercel.app/api?username=DYHARDx&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=00000000&title_color=0969da&icon_color=0969da&text_color=6e7781" alt="GitHub Stats" height="170"/>
+
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=DYHARDx&hide_border=true&background=00000000&ring=0969da&fire=0969da&currStreakLabel=0969da&sideLabels=0969da&currStreakNum=6e7781&sideNums=6e7781&dates=6e7781" alt="GitHub Streak" height="170"/>
+
+</div>
+
+## Contribution Activity
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=DYHARDx&theme=github-compact&hide_border=true&area=true" alt="Contribution Graph" width="95%"/>
 
 </div>
 
