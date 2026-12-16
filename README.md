@@ -30,7 +30,7 @@ With **350+ merged pull requests** across open source programs (including **Code
 
 - **Founder, Nexus Spring of Code ([nsoc.in](https://nsoc.in)):** Open source program with sponsors and community partners, reaching **3,500+ contributors** in the previous cohort, plus **NexusCode ([code.nsoc.in](https://code.nsoc.in))** powered by Google Gemini.
 - **LPU Nexus ([lpunexus.xyz](https://lpunexus.xyz)):** Platform used weekly by around **20,000 students** at my university.
-- **Open Source Rankings:** **Rank #1 Contributor & Project Administrator** at Code Social '25 · **Official Top #3 Contributor** at GirlScript Summer of Code '25 (200+ PRs, LOR recipient) · **Hacktoberfest '25 Super Contributor**.
+- **Open Source Rankings:** **Rank #1 Contributor & Project Administrator** at Code Social '25 · **Official Top #3 Contributor** at GirlScript Summer of Code '25 (LOR recipient) · **Hacktoberfest '25 Super Contributor**.
 - **Speaker & Community:** Spoken at **Build with AI** (Tech Yuva × GDG Gurugram, 200+ attendees) · Outreach Team Member at **LPU E-Cell**.
 - **Certifications:** Oracle Certified Foundations Associate · Google Gemini Certified University Student · Postman API Fundamentals Student Expert.
 - **GitHub Achievements:** Pull Shark x3, Quickdraw, Starstruck.
